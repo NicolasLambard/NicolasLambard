@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NicolasLambard&days=31&area=true&radius=10&bg_color=0D1117&border_color=30363D&color=9198A1&title_color=F0F6FC&line=3FB950&point=F0F6FC&area_color=3FB950&custom_title=Contributions%20des%2031%20derniers%20jours" width="100%" alt="Contributions des 31 derniers jours" />
+  <img src="./activite.svg" width="100%" alt="Contributions des 31 derniers jours" />
 </p>
 
 ## Stack
