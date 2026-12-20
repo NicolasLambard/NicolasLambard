@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Nicolas Lambard, administrateur systèmes et réseaux. Un manchot empereur contemple une aurore boréale depuis un radeau de glace.">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030A16"/>
+      <stop offset="0.45" stop-color="#07213A"/>
+      <stop offset="0.8" stop-color="#0E4669"/>
+      <stop offset="1" stop-color="#2C86AB"/>
+    </linearGradient>
+    <linearGradient id="mer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11577E"/>
+      <stop offset="1" stop-color="#041A2D"/>
+    </linearGradient>
+    <linearGradient id="ruban1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#34D399" stop-opacity="0.9"/>
+      <stop offset="0.65" stop-color="#5EEAD4" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ruban2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#5EEAD4" stop-opacity="0.7"/>
+      <stop offset="0.8" stop-color="#A78BFA" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="voile" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#030A16" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#030A16" stop-opacity="0.25"/>
+      <stop offset="0.7" stop-color="#030A16" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ventre" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D5E8F3"/>
+    </linearGradient>
+    <radialGradient id="lueur" cx="0.5" cy="1" r="0.6">
+      <stop offset="0" stop-color="#9BE7F2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9BE7F2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="flou-large" x="-10%" y="-150%" width="120%" height="400%"><feGaussianBlur stdDeviation="15"/></filter>
+    <filter id="flou-moyen" x="-10%" y="-150%" width="120%" height="400%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="flou-fin" x="-10%" y="-150%" width="120%" height="400%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <radialGradient id="col" cx="0.5" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#FFB703" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFB703" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="silhouette"><path d="M962 113 C 973 110, 982 117, 985 130 C 1003 150, 1012 188, 1005 224 L 1014 238 L 966 238 C 948 232, 940 200, 944 172 C 946 156, 951 146, 954 138 C 951 134, 950 130, 950 127 L 931 120.5 L 951 118 C 953 115, 957 113, 962 113 Z"/></clipPath>
+    <clipPath id="cadre"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      .nom { font: 700 62px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #FFFFFF; letter-spacing: -0.5px; }
+      .role { font: 500 25px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #CDE9F7; }
+      .etoile { fill: #FFFFFF; animation: scintille 3.4s ease-in-out infinite; }
+      .e2 { animation-delay: 1.1s; } .e3 { animation-delay: 2.2s; }
+      .ruban { animation: respire 9s ease-in-out infinite; }
+      .ruban.b { animation-duration: 12s; animation-delay: -4s; }
+      .flocon { fill: #FFFFFF; opacity: .75; animation: tombe 12s linear infinite; }
+      .flocon.l { animation-duration: 18s; opacity: .45; }
+      .flocon.d { animation-delay: -6s; }
+      .radeau { animation: tangue 7s ease-in-out infinite; transform-origin: 980px 250px; }
+      .vagues { animation: glisse 7s ease-in-out infinite; }
+      @keyframes scintille { 0%, 100% { opacity: .95; } 50% { opacity: .25; } }
+      @keyframes respire { 0%, 100% { opacity: .55; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-6px); } }
+      @keyframes tombe { from { transform: translateY(-40px); } to { transform: translateY(340px); } }
+      @keyframes tangue { 0%, 100% { transform: translateY(0) rotate(-0.6deg); } 50% { transform: translateY(3px) rotate(0.6deg); } }
+      @keyframes glisse { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-20px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cadre)">
+    <rect width="1200" height="320" fill="url(#ciel)"/>
+
+    <!-- étoiles -->
+    <circle class="etoile" cx="58" cy="34" r="1.6"/><circle class="etoile e2" cx="150" cy="62" r="1.1"/>
+    <circle class="etoile e3" cx="236" cy="24" r="1.8"/><circle class="etoile" cx="322" cy="52" r="1.1"/>
+    <circle class="etoile e2" cx="412" cy="20" r="1.5"/><circle class="etoile e3" cx="508" cy="44" r="1.2"/>
+    <circle class="etoile" cx="596" cy="18" r="1.8"/><circle class="etoile e2" cx="684" cy="40" r="1.1"/>
+    <circle class="etoile e3" cx="770" cy="22" r="1.5"/><circle class="etoile" cx="858" cy="48" r="1.2"/>
+    <circle class="etoile e2" cx="930" cy="18" r="1.8"/><circle class="etoile e3" cx="1022" cy="36" r="1.1"/>
+    <circle class="etoile" cx="1100" cy="20" r="1.6"/><circle class="etoile e2" cx="1164" cy="58" r="1.2"/>
+    <circle class="etoile e3" cx="96" cy="96" r="1"/><circle class="etoile" cx="1136" cy="104" r="1"/>
+
+    <!-- aurore : halo large, ruban, filet lumineux -->
+    <g class="ruban">
+      <path d="M-60 128 C 170 28, 390 156, 630 82 S 1050 18, 1260 100" fill="none" stroke="url(#ruban1)" stroke-width="58" stroke-linecap="round" filter="url(#flou-large)" opacity=".8"/>
+      <path d="M-60 128 C 170 28, 390 156, 630 82 S 1050 18, 1260 100" fill="none" stroke="url(#ruban1)" stroke-width="20" stroke-linecap="round" filter="url(#flou-moyen)"/>
+      <path d="M-60 128 C 170 28, 390 156, 630 82 S 1050 18, 1260 100" fill="none" stroke="#D9FFF6" stroke-width="3" stroke-linecap="round" filter="url(#flou-fin)" opacity=".7"/>
+    </g>
+    <g class="ruban b">
+      <path d="M-60 168 C 230 100, 480 186, 730 122 S 1090 82, 1260 144" fill="none" stroke="url(#ruban2)" stroke-width="36" stroke-linecap="round" filter="url(#flou-large)" opacity=".75"/>
+      <path d="M-60 168 C 230 100, 480 186, 730 122 S 1090 82, 1260 144" fill="none" stroke="url(#ruban2)" stroke-width="10" stroke-linecap="round" filter="url(#flou-moyen)"/>
+    </g>
+
+    <!-- lueur de l'horizon -->
+    <rect x="0" y="120" width="1200" height="120" fill="url(#lueur)"/>
+
+    <!-- montagnes lointaines -->
+    <path d="M0 240 L0 224 L60 208 L120 222 L190 202 L260 224 L340 212 L420 228 L520 210 L600 226 L700 206 L780 224 L860 214 L940 228 L1040 208 L1120 222 L1200 206 L1200 240 Z" fill="#6FA9C9" opacity=".45"/>
+
+    <!-- icebergs -->
+    <path d="M612 240 L668 178 L700 198 L744 162 L802 240 Z" fill="#C4E3F2"/>
+    <path d="M744 162 L802 240 L756 240 Z" fill="#7FB3CF"/>
+    <path d="M668 178 L700 198 L686 240 L652 240 Z" fill="#9CCBE2"/>
+    <path d="M1090 240 L1130 188 L1158 206 L1188 172 L1200 182 L1200 240 Z" fill="#C4E3F2"/>
+    <path d="M1130 188 L1158 206 L1148 240 L1118 240 Z" fill="#9CCBE2"/>
+
+    <!-- mer -->
+    <rect y="240" width="1200" height="80" fill="url(#mer)"/>
+    <path d="M0 240.5 H1200" stroke="#BFE3F5" stroke-opacity=".4"/>
+    <ellipse cx="560" cy="262" rx="470" ry="12" fill="#5EEAD4" opacity=".16" filter="url(#flou-moyen)"/>
+    <path d="M620 240 L802 240 L778 262 L650 262 Z" fill="#C4E3F2" opacity=".1"/>
+    <g class="vagues" fill="none" stroke="#8ECAE6" stroke-width="2" stroke-linecap="round" opacity=".45">
+      <path d="M70 268 q14 -8 28 0 t28 0"/><path d="M250 296 q14 -8 28 0 t28 0"/>
+      <path d="M430 272 q14 -8 28 0 t28 0"/><path d="M640 292 q14 -8 28 0 t28 0"/>
+      <path d="M780 270 q14 -8 28 0 t28 0"/><path d="M1120 284 q14 -8 28 0 t28 0"/>
+    </g>
+
+    <!-- voile sombre derrière le texte -->
+    <rect width="1200" height="320" fill="url(#voile)"/>
+
+    <!-- neige -->
+    <circle class="flocon" cx="120" cy="0" r="2.4"/><circle class="flocon l d" cx="300" cy="-20" r="1.8"/>
+    <circle class="flocon d" cx="470" cy="-10" r="2"/><circle class="flocon l" cx="640" cy="0" r="2.4"/>
+    <circle class="flocon" cx="820" cy="-30" r="1.8"/><circle class="flocon l d" cx="900" cy="-10" r="2.2"/>
+    <circle class="flocon d" cx="1070" cy="0" r="2"/><circle class="flocon l" cx="1150" cy="-20" r="2.4"/>
+    <circle class="flocon l" cx="40" cy="-30" r="1.8"/><circle class="flocon d" cx="730" cy="-20" r="1.6"/>
+
+    <!-- texte -->
+    <rect x="72" y="86" width="56" height="5" rx="2.5" fill="#FFB703"/>
+    <text class="nom" x="70" y="156">Nicolas Lambard</text>
+    <text class="role" x="72" y="198">Administrateur systèmes et réseaux</text>
+
+    <!-- radeau de glace et manchot empereur, de profil, tourné vers l'aurore -->
+    <g class="radeau">
+      <path d="M896 266 L1070 264 L1050 286 L918 288 Z" fill="#A9D3E8" opacity=".16"/>
+      <path d="M872 246 L1092 244 L1070 264 L896 266 Z" fill="#A9D3E8"/>
+      <path d="M872 246 L900 232 L1058 230 L1092 244 Z" fill="#F4FAFD"/>
+      <ellipse cx="980" cy="239" rx="40" ry="4.5" fill="#8FBFD8" opacity=".7"/>
+
+      <path d="M951 238 L972 238 L970 241.5 L944 241.5 Z" fill="#16283A"/>
+      <path d="M962 113 C 973 110, 982 117, 985 130 C 1003 150, 1012 188, 1005 224 L 1014 238 L 966 238 C 948 232, 940 200, 944 172 C 946 156, 951 146, 954 138 C 951 134, 950 130, 950 127 L 931 120.5 L 951 118 C 953 115, 957 113, 962 113 Z" fill="#0B1826"/>
+      <g clip-path="url(#silhouette)">
+        <ellipse cx="948" cy="194" rx="31" ry="52" fill="url(#ventre)"/>
+        <ellipse cx="969" cy="141" rx="11" ry="15" fill="url(#col)"/>
+      </g>
+      <path d="M975 150 C 990 162, 997 190, 991 214 C 984 200, 976 176, 971 158 Z" fill="#132739"/>
+      <path d="M985 130 C 1003 150, 1012 188, 1005 224" fill="none" stroke="#5EEAD4" stroke-opacity=".45" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M936 122.6 L950 126.4" fill="none" stroke="#FB8500" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="959" cy="122.5" r="1.5" fill="#CDE9F7"/>
+    </g>
+  </g>
+</svg>
